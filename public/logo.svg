@@ -1,0 +1,22 @@
+<svg viewBox="0 0 320 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MelhoresCasinosFaro">
+<title>MelhoresCasinosFaro</title>
+<defs>
+<linearGradient id="logoGlow" x1="1" y1="4" x2="47" y2="44" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F59E0B"/><stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="logoAccent" x1="58" y1="27" x2="300" y2="27" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F59E0B"/><stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect x="1" y="4" width="46" height="40" rx="7" fill="#292524" stroke="#F59E0B" stroke-width="1.5"/>
+<rect x="1" y="4" width="46" height="40" rx="7" fill="url(#logoGlow)" opacity="0.35"/>
+<path d="M6 32h36M10 32V22a6 6 0 0 1 12 0v10M22 32V18a6 6 0 0 1 12 0v14M34 32V22a6 6 0 0 1 8 0v10" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<path d="M6 32h36" stroke="#D97706" stroke-width="2" stroke-linecap="round"/>
+<circle cx="24" cy="14" r="7" fill="#1C1917" stroke="#F59E0B" stroke-width="1.2"/>
+<circle cx="24" cy="14" r="4.5" fill="none" stroke="#44403C" stroke-width="0.8" stroke-dasharray="2 1.5"/>
+<path d="M21.64 16.50L20.70 16.50L20.70 11.49L22.21 11.49L23.12 14.91L24.02 11.49L25.54 11.49L25.54 16.50L24.60 16.50L24.60 12.56L23.60 16.50L22.63 16.50L21.64 12.56" fill="#F59E0B"/>
+<path d="M42 10l0.8 2 2 0.8-2 0.8-0.8 2-0.8-2-2-0.8 2-0.8 0.8-2z" fill="#F59E0B" opacity="0.85"/>
+<text x="58" y="22" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="13" letter-spacing="0.02em">MelhoresCasinosFaro</text>
+<text x="58" y="38" fill="#F59E0B" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="9" letter-spacing="0.08em">CASINOS ONLINE PORTUGAL</text>
+<rect x="58" y="26" width="180" height="2" rx="1" fill="url(#logoAccent)"/>
+</svg>
